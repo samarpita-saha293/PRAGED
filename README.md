@@ -18,7 +18,7 @@ __Please compile in order:__
 2. [MissionProjectFileTransfer.sh](MissionProjectFileTransfer.sh) - This script moves files into Mission project directories and separates PRAGED data from unrelated files.
 3. [exomescript.sh](exomescript.sh)/[genomescript.sh](genomescript.sh) - Performs WES and WGS data analysis
 
-__In place of exome_script you may use the following script as per your requirement:__
+__In place of exome_script you may use the following scripts as per your requirement:__
 
 - [genomescript_withadapterseq.sh](genomescript_withadapterseq.sh) -
 - [genomescript_withouttrimgalore.sh](genomescript_withouttrimgalore.sh) -
