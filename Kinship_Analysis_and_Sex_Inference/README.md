@@ -9,7 +9,7 @@
 
 Keep all sample-wise bam and index files together in a dedicated directory and update the input directory paths, reference genome, SNP sites VCF and Targeted BED file paths in the scripts according to your local setup before execution.
 
-For interpreting the results please refer to [Kinship_analysis.pdf](Kinship_analysis.pdf).
+__For interpreting the results please refer to [Kinship_analysis.pdf](Kinship_analysis.pdf).__
 
 ### Output Directory
 
@@ -25,6 +25,6 @@ somalier_kinship/
 └── sex_coverage_results/
     └── sex_coverage_summary.tsv
 ```
-somalier_results/: Contains Somalier extraction and kinship analysis outputs, including the individual .somalier files and summary TSV files.
+- somalier_results/: Contains Somalier extraction and kinship analysis outputs, including the individual .somalier files and summary TSV files.
 
-sex_coverage_results/: Contains the sex chromosome dosage analysis results based on normalized sequencing depth across autosomes and non-PAR regions of chromosomes X and Y.
+- sex_coverage_results/: Contains the sex chromosome dosage analysis results based on normalized sequencing depth across autosomes and non-PAR regions of chromosomes X and Y.
