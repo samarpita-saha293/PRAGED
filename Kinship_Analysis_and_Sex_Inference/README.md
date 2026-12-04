@@ -9,7 +9,7 @@
 
 Keep all sample-wise bam and index files together in a dedicated directory and update the input directory paths, reference genome, SNP sites VCF and Targeted BED file paths in the scripts according to your local setup before execution.
 
-For interpreting the results please refer to [genomescript_withadapterseq.sh](genomescript_withadapterseq.sh).
+For interpreting the results please refer to [Kinship_analysis.pdf](Kinship_analysis.pdf).
 
 ### Output Directory
 
