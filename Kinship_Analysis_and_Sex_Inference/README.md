@@ -7,4 +7,4 @@
 - Targeted BED coordinate for WES data
 - Somalier
 
-Keep all sample-wise bam and index files together in a dedicated directory and Update the input directory paths, reference genome, SNP sites VCF and Targeted BED file paths in the scripts according to your local setup before execution.
+Keep all sample-wise bam and index files together in a dedicated directory and update the input directory paths, reference genome, SNP sites VCF and Targeted BED file paths in the scripts according to your local setup before execution.
